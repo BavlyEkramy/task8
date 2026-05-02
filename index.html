@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM & Events Practice</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="./index.js" defer></script>
+  </head>
+  <body>
+
+    <div class="card">
+
+      <!-- Title -->
+      <h1 id="main-title">Hello World!</h1>
+
+      <!-- 1. Input to change title text -->
+      <input type="text" id="name-input" placeholder="Type your name..." />
+      <button id="change-title-btn">Change Title</button>
+
+      <!-- 2. Color buttons -->
+      <div class="color-buttons">
+        <button class="color-btn" data-color="#4f46e5">Purple</button>
+        <button class="color-btn" data-color="#0ea5e9">Blue</button>
+        <button class="color-btn" data-color="#22c55e">Green</button>
+        <button class="color-btn" data-color="#f97316">Orange</button>
+      </div>
+
+      <!-- 3. Counter -->
+      <div class="counter-section">
+        <button id="minus-btn">−</button>
+        <span id="counter-display">0</span>
+        <button id="plus-btn">+</button>
+      </div>
+
+      <!-- 4. Toggle box -->
+      <button id="toggle-btn">Show Box</button>
+      <div id="box" class="box hidden">🎉 You found the hidden box!</div>
+
+    </div>
+
+  </body>
+</html>
